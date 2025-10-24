@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../bday"
+		},
+		{
+			"path": "../card"
+		}
+	],
+	"settings": {}
+}
